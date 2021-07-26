@@ -26,7 +26,7 @@
 
 [Random Box Spawnpoint](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Random-Box-Tool)
 
-[Weapon Buy Placer](https://github.com/Zet0rz/nzombies/wiki/Weapon-Buy-Tool)
+[Weapon Buy Placer](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Weapon-Buy-Tool)
 
 [Perk Machine Placer](https://github.com/Zet0rz/nzombies/wiki/Perk-Machine-Tool)
 
