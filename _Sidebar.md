@@ -6,7 +6,7 @@
 
 [Using Creative Mode](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Using-Creative-Mode)
 
-[Good Map Practices](https://github.com/Zet0rz/nzombies/wiki/Good-Map-Practices)
+[Good Map Practices](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Good-Map-Practices)
 
 [Basic Navmesh Creation & Editing](https://github.com/Zet0rz/nzombies/wiki/Basic-Navmesh-Editing)
 
