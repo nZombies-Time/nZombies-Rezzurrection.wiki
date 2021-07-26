@@ -4,7 +4,7 @@
 
 [Choosing a Good Map](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Choosing-a-map)
 
-[Using Creative Mode](https://github.com/Zet0rz/nzombies/wiki/Using-Creative-Mode)
+[Using Creative Mode](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Using-Creative-Mode)
 
 [Good Map Practices](https://github.com/Zet0rz/nzombies/wiki/Good-Map-Practices)
 
