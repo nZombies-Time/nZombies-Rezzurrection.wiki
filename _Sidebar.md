@@ -12,7 +12,7 @@
 
 [Creating a Map Script](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Map-Scripting) _(Advanced)_
 
-[Uploading and Sharing](https://github.com/Zet0rz/nzombies/wiki/Uploading-a-Config-to-the-Workshop)
+[Uploading and Sharing](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Uploading-to-the-Workshop-and-Sharing)
 
 ### Basic Tools
 
