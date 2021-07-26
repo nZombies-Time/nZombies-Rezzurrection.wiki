@@ -2,7 +2,7 @@
 
 ### Map Creation Process
 
-[Choosing a Good Map](https://github.com/Zet0rz/nzombies/wiki/Choosing-a-good-map)
+[Choosing a Good Map](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Choosing-a-map)
 
 [Using Creative Mode](https://github.com/Zet0rz/nzombies/wiki/Using-Creative-Mode)
 
