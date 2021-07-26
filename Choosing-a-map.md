@@ -78,4 +78,4 @@ _Maps such as those from CSS will not work well, simply because there are no goo
 
 # Getting Started
 
-Once you have picked your map, you are ready to arm it for nZombies. Install the map into Garry's Mod like you would any other map, then load it in in the nZombies gamemode. Once that is done, continue on to the tutorial on [how to use Creative Mode](https://github.com/Zet0rz/nzombies/wiki/Using-Creative-Mode).
+Once you have picked your map, you are ready to arm it for nZombies. Install the map into Garry's Mod like you would any other map, then load it in in the nZombies gamemode. Once that is done, continue on to the tutorial on [how to use Creative Mode](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Using-Creative-Mode).
