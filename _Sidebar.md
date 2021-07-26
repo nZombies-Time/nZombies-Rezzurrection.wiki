@@ -10,9 +10,7 @@
 
 [Navmesh Creation & Editing](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Navmesh-Creation-and-Editing)
 
-[Creating a Map Script](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting) _(Advanced)_
-
-[Advanced Map Scripts](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced) _(Advanced)_
+[Creating a Map Script](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Map-Scripting) _(Advanced)_
 
 [Uploading and Sharing](https://github.com/Zet0rz/nzombies/wiki/Uploading-a-Config-to-the-Workshop)
 
