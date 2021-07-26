@@ -24,7 +24,7 @@
 
 [Door Locker](https://github.com/Zet0rz/nzombies/wiki/Door-Locker-Tool)
 
-[Random Box Spawnpoint](https://github.com/Zet0rz/nzombies/wiki/Random-Box-Tool)
+[Random Box Spawnpoint](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Random-Box-Tool)
 
 [Weapon Buy Placer](https://github.com/Zet0rz/nzombies/wiki/Weapon-Buy-Tool)
 
