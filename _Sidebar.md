@@ -20,7 +20,7 @@
 
 [Special Spawn Creator](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Special-Spawn-Tool)
 
-[Player Spawn Creator](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Player-Spawn)
+[Player Spawn Creator](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Player-Spawn-Tool)
 
 [Door Locker](https://github.com/Zet0rz/nzombies/wiki/Door-Locker-Tool)
 
