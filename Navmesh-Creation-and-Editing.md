@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 
 **What is a navmesh and why do i need it?**
 
@@ -47,10 +47,10 @@ Example 1 Boxes:
 ![unreach_1](http://images.akamai.steamusercontent.com/ugc/434946477075390738/5DA54C45460068093C887C8DD9D7EA57D753DD6A/)
 ![unreach_1_after](http://images.akamai.steamusercontent.com/ugc/434946477075379581/10877570957F981D29F589666EDD1F4323AFB96B/)
 
-### Advanced Editing
+## Advanced Editing
 
 
-## Attributes
+### Attributes
 
 There are several attributes that can be applied to single nav areas, that will have impact on the zombies behaviour.
 While there are many attributes you can set on nav areas the following sections will only list those that have impact on zombies.
