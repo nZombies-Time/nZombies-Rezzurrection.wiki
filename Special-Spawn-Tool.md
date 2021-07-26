@@ -1,5 +1,5 @@
 # Special Spawn Creator
-The Special Spawn Creator is a tool much like the [Zombie Spawn Creator](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Zombie-Spawn) tool. Spawnpoints created by this tool however should be placed _inside_ the playing area, as they are used for spawning special enemies that need to spawn in the map, such as Hellhounds, as well as for respawning players near themselves should they die with Who's Who. The tool does not require Advanced Mode and does not have any extra options when Advanced Mode is enabled. Special Spawns created with the tool are only visible in Creative Mode and look like a red player in T-stance.
+The Special Spawn Creator is a tool much like the [Zombie Spawn Creator](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Zombie-Spawn-Tool) tool. Spawnpoints created by this tool however should be placed _inside_ the playing area, as they are used for spawning special enemies that need to spawn in the map, such as Hellhounds, as well as for respawning players near themselves should they die with Who's Who. The tool does not require Advanced Mode and does not have any extra options when Advanced Mode is enabled. Special Spawns created with the tool are only visible in Creative Mode and look like a red player in T-stance.
 
 ![The tool's interface](https://i.imgur.com/S56rvyK.png)
 
@@ -7,7 +7,7 @@ _The tool's interface._
 
 ### Interface and Options
 
-The Special Spawn Creator tool has the same two options as the [Zombie Spawn Creator](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Zombie-Spawn) tool. It gets no extra options from Advanced Mode.
+The Special Spawn Creator tool has the same two options as the [Zombie Spawn Creator](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Zombie-Spawn-Tool) tool. It gets no extra options from Advanced Mode.
 
 - __Enable Flag?__
 
