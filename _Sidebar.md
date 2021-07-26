@@ -8,9 +8,7 @@
 
 [Good Map Practices](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Good-Map-Practices)
 
-[Basic Navmesh Creation & Editing](https://github.com/Zet0rz/nzombies/wiki/Basic-Navmesh-Editing)
-
-[Advanced Navmesh Editing](https://github.com/Zet0rz/nzombies/wiki/Advanced-Navmesh-Editing)
+[Navmesh Creation & Editing](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Navmesh-Creation-and-Editing)
 
 [Creating a Map Script](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting) _(Advanced)_
 
