@@ -6,4 +6,4 @@ If you want to learn about the tools, use the Tools section.
 
 If you are a developer or are making guns and want them to have special features in this gamemode, check out the Dev section at the bottom of the sidebar.
 
-Most of the info on this wiki has been copied over from the original nzombies wiki.
+Most of the info on this wiki has been copied over from the original nzombies wiki and as such is still a work in progress.
