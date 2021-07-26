@@ -18,7 +18,7 @@
 
 [Zombie Spawn Creator](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Zombie-Spawn)
 
-[Special Spawn Creator](https://github.com/Zet0rz/nzombies/wiki/Special-Spawn-Tool)
+[Special Spawn Creator](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Special-Spawn-Tool)
 
 [Player Spawn Creator](https://github.com/Zet0rz/nzombies/wiki/Player-Spawn-Tool)
 
