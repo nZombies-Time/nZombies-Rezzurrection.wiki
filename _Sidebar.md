@@ -16,7 +16,7 @@
 
 ### Basic Tools (OLD, NEEDS UPDATE)
 
-[Zombie Spawn Creator](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Zombie-Spawn)
+[Zombie Spawn Creator](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Zombie-Spawn-Tool)
 
 [Special Spawn Creator](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Special-Spawn-Tool)
 
