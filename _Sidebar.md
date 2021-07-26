@@ -44,7 +44,7 @@
 
 [Prop Remover](https://github.com/Zet0rz/nzombies/wiki/Prop-Remover-Tool)
 
-### Advanced Tools
+### Advanced Tools (OLD, NEEDS UPDATE)
 
 [Nav Editor](https://github.com/Zet0rz/nzombies/wiki/Nav-Editor-Tool)
 
