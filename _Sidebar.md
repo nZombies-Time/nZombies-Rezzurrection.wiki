@@ -30,7 +30,7 @@
 
 [Perk Machine Placer](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Perk-Machine-Tool)
 
-[Barricade Creator NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Barricade-Tool)
+[Barricade Creator](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Barricade-Tool)
 
 [Electricity Switch Placer NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Electricity-Tool)
 
