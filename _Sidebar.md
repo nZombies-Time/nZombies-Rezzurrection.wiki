@@ -60,7 +60,7 @@
 
 ### Dev & Debug
 
-[Conflicts & Incompatibilities NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Finding-Conflicts-&-Known-Incompatibilities)
+[Conflicts & Incompatibilities](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Finding-Conflicts-and-Known-Incompatibilities)
 
 [Weapon Modifiers & Attributes NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Weapon-Modifications-&-Attributes)
 
