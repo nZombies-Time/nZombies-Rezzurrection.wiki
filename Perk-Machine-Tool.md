@@ -129,8 +129,8 @@ This option is a dropdown containing all perks from the gamemode. Picking one ma
 ### Explosive Everclear
 
 **Cost:** 3000  
-**Description:** Explosive everclear when owned, will give you a chance to cause a large explosion when killing a zombie. Explosion origin is where the zombie is killed.  
-**Upgrade:** Increases chance that an explosion will occur.  The explosion also has increased damage.  
+**Description:** Explosive everclear when owned, will give you a chance to create a large fire trap when killing a zombie. Fire trap origin is where the zombie is killed.  
+**Upgrade:** Increases chance that a fire trap is created.  The fire trap also has increased damage.  
 
 ![](https://i.imgur.com/GQqipuB.png)
 
