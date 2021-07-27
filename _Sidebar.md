@@ -44,7 +44,7 @@
 
 [Spawn Test Zombie](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Test-Zombie-Tool)
 
-[Traps & Buttons](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Traps,-Buttons,-and-Logic-Gates) _Advanced_
+[Traps & Buttons](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Traps,-Buttons,-and-Logic-Gates) _(Advanced)_
 
 ### THE NAVMESH
 
