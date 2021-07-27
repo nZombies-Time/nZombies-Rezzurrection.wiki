@@ -38,7 +38,7 @@
 
 [Easter Egg Placer](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Easter-Egg-Tool)
 
-[Map Settings NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Map-Settings-Tool)
+[Map Settings](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Map-Settings)
 
 [Prop Remover](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Prop-Remover-Tool)
 
