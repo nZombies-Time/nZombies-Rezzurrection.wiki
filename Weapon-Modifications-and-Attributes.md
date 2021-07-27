@@ -5,13 +5,13 @@ This page contains a list of things you can apply to your weapons that will modi
 ***
 
 ### List of Modifiers
-- [Wonder Weapon](https://github.com/Zet0rz/nzombies/wiki/Weapon-Modifications-&-Attributes#wonder-weapon)
-- [Pack-a-Punch Function](https://github.com/Zet0rz/nzombies/wiki/Weapon-Modifications-&-Attributes#pack-a-punch-function)
-- [Re-Pack-a-Punch Function & Text](https://github.com/Zet0rz/nzombies/wiki/Weapon-Modifications-&-Attributes#re-pack-a-punch-function)
-- [Pack-a-Punch Name](https://github.com/Zet0rz/nzombies/wiki/Weapon-Modifications-&-Attributes#pack-a-punch-name)
-- [Pack-a-Punch Replacement](https://github.com/Zet0rz/nzombies/wiki/Weapon-Modifications-&-Attributes#pack-a-punch-replacement)
-- [Max Ammo Function](https://github.com/Zet0rz/nzombies/wiki/Weapon-Modifications-&-Attributes#max-ammo-function)
-- [More Weapon Attributes](https://github.com/Zet0rz/nzombies/wiki/Weapon-Modifications-&-Attributes#more-weapon-attributes)
+- [Wonder Weapon](#wonder-weapon)
+- [Pack-a-Punch Function](#pack-a-punch-function)
+- [Re-Pack-a-Punch Function & Text](#re-pack-a-punch-function)
+- [Pack-a-Punch Name](#pack-a-punch-name)
+- [Pack-a-Punch Replacement](#pack-a-punch-replacement)
+- [Max Ammo Function](#max-ammo-function)
+- [More Weapon Attributes](#more-weapon-attributes)
 
 ***
 
