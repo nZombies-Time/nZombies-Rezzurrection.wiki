@@ -27,11 +27,23 @@ This option is a dropdown containing all perks from the gamemode. Picking one ma
 # Table of Contents
 - [Amish Ale](#amish-ale)
 - [Danger Costa-Rican](#danger-costa-rican)
+- [Deadshot Daiquiri](#deadshot-daiquiri)
+- [Der Wunderfizz](#der-wunderfizz)
+- [Double Tap](#double-tap)
+- [Double Tap II](#double-tap-ii)
+- [Electric Cherry](#electric-cherry)
+- [Elemental Pop](#elemental-pop)
+- [Explosive Everclear](#explosive-everclear)
+- [Gobbledumb](#gobbledumbapril-fools)
+- [Juggernog](#juggernog)
+- [Juicer's Gin](#juicers-gin)
+- [Mule Kick](#mule-kick)
+- [Napalm Nectar](#napalm-nectar)
+- [Pack-a-Punch](#pack-a-punch)
+- [PhD Flopper](#phd-flopper)
+- [Quick Revive](#quick-revive)
 - []()
-- []()
-- []()
-- []()
-- []()
+
 ## Perks and Gallery
 ### Amish Ale
 
@@ -235,13 +247,13 @@ This option is a dropdown containing all perks from the gamemode. Picking one ma
 
 ### Quick Revive
 
-**Cost:**  
-**Description:**   
-**Upgrade:**   
+**Cost:** 1500  
+**Description:** Quick revive has 2 different functions depending on whether you're in singleplayer or multiplayer. In singleplayer, once you buy quick revive, the perk will pick you up if you go down. You lose the perk in this process. In multiplayer, you revive teammates faster.    
+**Upgrade:** N/A  
 
-![](https://i.imgur.com/k7lddmz.png)
+![](https://i.imgur.com/OL6NXw4.png)
 
-* perk machine.*  
+*Quick Revive perk machine.*  
 
 
 ### Random-o-Politan
