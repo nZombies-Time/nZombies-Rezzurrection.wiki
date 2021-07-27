@@ -1,5 +1,5 @@
 # Invisible Wall Creator
-The Invisible Walls are square walls that have variable size and are easily created by selecting 3 corners' positions. The Invisible Walls created from this are more suitable for large-scale blocking that aligns with the map. These Invisible Blocks cannot rotate and are limited to the alignment of the map. For a prop-based invisible wall that can be rotated freely, see the [Invisible Block Spawner](https://github.com/Zet0rz/nzombies/wiki/Invisible-Block-Tool) tool. This tool does not require Advanced Mode and does not gain any extra options from it
+The Invisible Walls are square walls that have variable size and are easily created by selecting 3 corners' positions. The Invisible Walls created from this are more suitable for large-scale blocking that aligns with the map. These Invisible Blocks cannot rotate and are limited to the alignment of the map. For a prop-based invisible wall that can be rotated freely, see the [Invisible Block Spawner](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Invisible-Block-Tool) tool. This tool does not require Advanced Mode and does not gain any extra options from it
 
 ![The tool's interface](http://i.imgur.com/YDD71RN.png)
 
