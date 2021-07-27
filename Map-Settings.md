@@ -1,7 +1,7 @@
 # Map Settings
 The Map Settings tool isn't so much of a tool as it is an interface that allows you to set various settings for your config. The settings cover a variety of options that are saved on a per-config basis, meaning it is tied to the config, not the map. The tool does not require Advanced Mode, but gains a long list of more options when enabled.
 
-![The tool's interface](http://i.imgur.com/kavbla4.png)
+![The tool's interface](https://i.imgur.com/xzNZ2NX.png)
 
 _The tool's interface when viewed with Advanced Mode._
 
@@ -9,15 +9,15 @@ _The tool's interface when viewed with Advanced Mode._
 
 - __Starting Weapon__
 
-Allows you to set which weapon players spawn with. If none are set, players will always spawn with whatever is defined in the `config/sh_constructor.lua` file (Default: fas2_glock20).
+Allows you to set which weapon players spawn with. If none is set, players will always spawn with whatever is defined in the `config/sh_constructor.lua` file (Default: robotnik_bo1_1911).
+
+- __Starting Knife__
+
+Allows you to set the knife the players spawn with.  If none is set, players will always spawn with whatever is defined in the `???` file (Default: nz_knife_boring).
 
 - __Starting Points__
 
 Allows you to set how many points players spawn with. By default this is 500 and ideally that should not be changed.
-
-- __Price__
-
-The cost of opening the door. Players will need to pay this amount of points to be able to open the door. Setting this to 0 will make the door open on game start.
 
 - __Easter Egg Song URL__
 
@@ -34,6 +34,131 @@ The text that is displayed in the prompt by the _Mismatch System_ when attemptin
 - __Gamemode Extensions__ _(Advanced)_
 
 When enabled, causes certain entities from other gamemodes to spawn when the map is reloaded. This can be used to make some easter eggs or objectives in maps from gamemodes such as Zombie Survival to work. As of now, these entities cover some of those from Zombie Survival, making many `zs_obj_`-maps work somewhat. The entities includes World Hints, Win/Lose Entity, Point Checkers, Round Checkers. _You need to reload your config/clean up the map for the entities to spawn._ This defaults to __off__.
+
+- __Special Round__
+
+Sets the type of special enemy (ex. hellhounds, nova crawlers, keepers, etc.) that is spawned during a special round. There is no right or wrong answer here. Pick whatever you want!  (Default Special Enemy: Hellhound)
+
+- __Boss__
+
+Sets the type of boss (ex. Panzer (Mildly broken), Brutus, George Romero, etc.) that is spawned if there are boss spawns on the map. There is no right or wrong answer here.  Pick whatever you want! (Default Boss: Panzer)
+
+- __Starting Spawns__ _(Advanced)_
+
+WIP Don't change unless you know what you're doing.
+
+- __Spawns Per Round__ _(Advanced)_
+
+WIP Don't change unless you know what you're doing.
+
+- __Max Spawns__ _(Advanced)_
+
+WIP Don't change unless you know what you're doing.
+
+- __Zombies Per Player__ _(Advanced)_
+
+WIP Don't change unless you know what you're doing.
+
+- __Spawns Per Player__ _(Advanced)_
+
+WIP Don't change unless you know what you're doing.
+
+- __Zombie Type__
+
+Sets the model/skin of the common zombies that should spawn in the config. There is no right or wrong answer here. Pick whatever you want!
+
+- __HUD Select__
+
+Sets the HUD image in the bottom right.  There is no right or wrong answer here.  Pick whatever you want!
+
+- __Perk Machine Skins__
+
+Sets the model/skin of the perk machines on the map.  **Note: Might need to respawn the perk machines or reload the config after saving it to see any change.**
+
+- __Mystery Box Skin__
+
+Sets the model/skin of the mystery boxes on the map.  **Note: Might need to respawn the mystery boxes or reload the config after saving it to see any changes.**
+
+- __Perk Icons__
+
+Sets the images of the perk icons on your HUD.  There is no right or wrong answer here.  Pick whatever you want!
+
+- __Perk Upgrades?__
+
+If checked, will use the perk upgrade system ingame.  See [This Page]() for more info on the perks themselves.
+
+
+
+### Extra Enemy Settings
+_(Advanced)_  
+![](https://i.imgur.com/G6bYhoi.png)  
+**THIS AREA IS A WIP AND I WILL FILL IT OUT WHEN I ACTUALLY UNDERSTAND HOW IT WORKS -CehkUrPrvldge the local wiki dude**
+
+
+
+### Font Settings
+![](https://i.imgur.com/XwXnEGS.png)  
+*All of these settings in this menu are personal preference. Use whatever you want!*
+
+- __Main Menu Font__
+
+Changes the font of the main font.
+
+- __Gun Name and Pickup Font__
+
+Changes the font of the name of your gun and interactables (Wallbuys, mystery box, pack a punch, etc.)
+
+- __Point Display Font__
+
+Changes the font of the point displays.
+
+- __Round Font__
+
+Changes the font of the round.  **NOTE: Some fonts may look a bit wierd as the round counter uses lowercase "i" for the first 5??? waves.**
+
+- __Ammo Font__
+
+Changes the font of the Primary??? ammo display.
+
+- __Ammo 2 Font__
+
+Changes the font of the Secondary??? ammo display.
+
+- __Font Thickness__
+
+Changes the thickness of all of the fonts.  
+   
+   
+   
+### Anti-Cheat
+![](https://i.imgur.com/lRABgpy.png)  
+*The Anti-Cheat menu.*  
+
+- __Enabled?__
+
+Turns the anti-cheat system on or off.
+
+- __Warn Players?__
+
+Shows "Return to map!" with a countdown on the player's screen.
+
+- __Save Last Spots?__
+
+Saves the last spot the player was at before they were detected. **(Uses more performance.)**
+
+- __Prevent Boosting?__
+
+Cancels out vertical velocity when player boost up faster than jump speed.
+
+- __No Crouch Jumps?__
+
+Turns crouch jumps into normal jumps to make climbing on stuff harder.
+
+- __Seconds for TP__
+
+Amount of seconds before a cheating player is teleported.
+
+
 
 ### Random Box Weapons
 _(Advanced)_
