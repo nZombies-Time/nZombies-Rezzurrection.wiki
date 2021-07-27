@@ -25,8 +25,9 @@ This option is a dropdown containing all perks from the gamemode. Picking one ma
 ## Perks and Gallery
 ### Amish Ale
 
-A joke perk turned actual perk.  This perk when owned will cause the player to gain 30 points per repaired barricade board rather than 10 points per repaired board.
-**Upgraded:** You gain a random chance to get 115 points from a repaired board. 
+**Cost:** 1000  
+**Description:** A joke perk turned actual perk.  This perk when owned will cause the player to gain 30 points per repaired barricade board rather than 10 points per repaired board.  
+**Upgrade:** You gain a random chance to get 115 points from a repaired board. 
 
 ![](https://i.imgur.com/ynZ3nXY.png)
 
@@ -35,9 +36,21 @@ A joke perk turned actual perk.  This perk when owned will cause the player to g
 
 ### Danger Costa-Rican
 
-This perk when owned will double the damage of any weapon that does DMG_BLAST.  Basically, any explosive weapon.
-**Upgraded:** Instead of double damage, you now do four times the explosive damage.
+**Cost:** 2000  
+**Description:** This perk when owned will double the damage of any weapon that does DMG_BLAST.  Basically, any explosive weapon.  
+**Upgrade:** Instead of double damage, you now do four times the explosive damage.
 
 ![](https://i.imgur.com/9eSOV3Q.png)
 
 *Danger Costa-Rican perk machine. The model/texture is a placeholder.*
+
+
+### Deadshot Daiquiri
+
+**Cost:** 2000  
+**Description:** This perk when owned will, upon zombie headshot, cause a zombie's head to explode for 200 damage with a 20% chance of proccing. The radius of the explosion is roughly half the radius of widow's wine's web explosion.  
+**Upgrade:**  Headshot explosion damage increased to 666 and chance of proccing increased to 33%.
+
+![](https://i.imgur.com/oLX8cXN.png)
+
+*Deadshot Daiquiri perk machine.*
