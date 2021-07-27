@@ -1,7 +1,7 @@
 # Invisible Block Spawner
 In many Garry's Mod maps there are places you can jump to but that Zombies cannot. Blocks created with this tool will have all their physical properties in-game, but are only visible in Creative Mode. This can be used to block players from going into certain areas or to perform certain jumps. For a more dynamic, square way to block off players, see the [Invisible Wall Creator](https://github.com/Zet0rz/nzombies/wiki/Invisible-Wall-Tool) tool. The tool does not require Advanced Mode and gains no extra options from it.
 
-![The tool's interface](http://i.imgur.com/ISpvERd.png)
+![The tool's interface](https://i.imgur.com/63j3TR0.png)
 
 _The tool's interface._
 
@@ -19,8 +19,9 @@ The Invisible Block Spawner tool doesn't come with a simple set of options, but 
 - Invisible Blocks can be shot through with bullets
 - Zombies also collide with these Invisible Blocks
 - Invisible Blocks can be used to make ramps or guide-walls for zombies to avoid them getting stuck
+- Invisible Blocks can be used with the door locker tool to create nice looking door buys without having to sacrifice map security.
 
 ### Gallery
-![The Zombie Spawnpoint entity](http://i.imgur.com/1FuA2cz.png)
+![The Zombie Spawnpoint entity](https://i.imgur.com/Fd8Uo8n.png)
 
-_A set of Invisible Blocks to create a curved wall._
+_Invisible blocks can be used to block off diagonal railing, prevent players from jumping on perk machines, create curved invisible walls, and more. They just require a bit of creativity on your part._
