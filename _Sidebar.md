@@ -22,7 +22,7 @@
 
 [Player Spawn Creator](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Player-Spawn-Tool)
 
-[Door Locker](https://github.com/Zet0rz/nzombies/wiki/Door-Locker-Tool)
+[Door Locker](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Door-Locker-Tool)
 
 [Random Box Spawnpoint](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Random-Box-Tool)
 
