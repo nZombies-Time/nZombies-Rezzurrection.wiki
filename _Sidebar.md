@@ -14,7 +14,7 @@
 
 [Uploading and Sharing](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Uploading-to-the-Workshop-and-Sharing)
 
-### Basic Tools (OLD, NEEDS UPDATE)
+### Tools of the Trade
 
 [Zombie Spawn Creator](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Zombie-Spawn-Tool)
 
