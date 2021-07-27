@@ -21,7 +21,7 @@ When enabled, spawnpoints created will be marked as Possible Spawn. When a new g
 ### Tips and Tricks
 
 - The random box will by default pick a random weapon out of all weapons with a valid World Model and that hasn't been blacklisted.
-- The list of possible weapons can be modified per-config in the [Map Settings](https://github.com/Zet0rz/nzombies/wiki/Map-Settings-Tool) tool when Advanced Mode is on.
+- The list of possible weapons can be modified per-config in the [Map Settings](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Map-Settings) tool when Advanced Mode is on.
 
 ### Gallery
 ![](https://i.imgur.com/7HFFTJb.png)
