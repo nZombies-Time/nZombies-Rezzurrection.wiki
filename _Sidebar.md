@@ -38,7 +38,7 @@
 
 [Invisible Wall Creator](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Invisible-Wall-Tool)
 
-[Easter Egg Placer NEED UPDATE](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Easter-Egg-Tool)
+[Easter Egg Placer](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Easter-Egg-Tool)
 
 [Map Settings NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Map-Settings-Tool)
 
