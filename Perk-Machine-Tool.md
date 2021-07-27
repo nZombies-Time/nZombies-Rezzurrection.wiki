@@ -1,5 +1,8 @@
 # Perk Machine Placer
-The Perk Machine Placer allows you to place down Perk Machines that give the player various useful effects when bought by players. Pack-a-Punch is counted as a Perk Machine in this tool. Their prices are always fixed and cannot be changed, only which perk it is can be changed. This tool does not require Advanced Mode and will not get any extra options from it. Despite not having any advanced options, perks do have one option listed in the map settings menu. That option is: Perk Upgrades?
+The Perk Machine Placer allows you to place down Perk Machines that give the player various useful effects when bought by players. Pack-a-Punch is counted as a Perk Machine in this tool. Their prices are always fixed and cannot be changed, only which perk it is can be changed. This tool does not require Advanced Mode and will not get any extra options from it. Despite not having any advanced options, perks do have one option listed in the map 
+settings menu. That option is: **Perk Upgrades?**  You can view perks and their upgrades [Here](#perks-and-gallery) 
+
+
 
 ![The tool's interface](https://i.imgur.com/2OAIZr5.png)
 
@@ -11,7 +14,7 @@ The Perk Machine Placer only has one single option; the type of perk.
 
 - __Perk__
 
-Which perk machine is placed. This option is a dropdown containing all perks from the gamemode. Picking one makes that one placed where shot.
+This option is a dropdown containing all perks from the gamemode. Picking one makes the toolgun place that machine where shot.
 
 ### Tool and Controls
 
@@ -19,15 +22,22 @@ Which perk machine is placed. This option is a dropdown containing all perks fro
 - Right Click: Remove the Perk Machine you're looking at.
 - Reload: Update the Perk Machine to the one set in the interface.
 
-### Gallery
-![](http://i.imgur.com/qKz4aJs.png)
+## Perks and Gallery
+### Amish Ale
 
-_The 4 original perks from WaW. From left to right: Juggernog, Speed Cola, Double Tap, Quick Revive._
+A joke perk turned actual perk.  This perk when owned will cause the player to gain 30 points per repaired barricade board rather than 10 points per repaired board.
+**Upgraded:** You gain a random chance to get 115 points from a repaired board. 
 
-![](http://i.imgur.com/pl5vCus.png)
+![](https://i.imgur.com/ynZ3nXY.png)
 
-_The 5 perks introduced in BO1. From left to right: Double Tap II, PhD Flopper, Stamin-Up, Deadshot Daiquiri, Mule Kick._
+*Amish Ale in all of it's glory.*
 
-![](http://i.imgur.com/DzBotqQ.png)
 
-_The 4 perks introduced in BO2. From left to right: Tombstone Soda, Who's Who, Vulture Aid Elixir, Electric Cherry._
+### Danger Costa-Rican
+
+This perk when owned will double the damage of any weapon that does DMG_BLAST.  Basically, any explosive weapon.
+**Upgraded:** Instead of double damage, you now do four times the explosive damage.
+
+![](https://i.imgur.com/9eSOV3Q.png)
+
+*Danger Costa-Rican perk machine. The model/texture is a placeholder.*
