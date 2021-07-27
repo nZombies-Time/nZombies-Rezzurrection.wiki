@@ -30,46 +30,46 @@
 
 [Perk Machine Placer](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Perk-Machine-Tool)
 
-[Barricade Creator](https://github.com/Zet0rz/nzombies/wiki/Barricade-Tool)
+[Barricade Creator NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Barricade-Tool)
 
-[Electricity Switch Placer](https://github.com/Zet0rz/nzombies/wiki/Electricity-Tool)
+[Electricity Switch Placer NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Electricity-Tool)
 
-[Invisible Block Spawner](https://github.com/Zet0rz/nzombies/wiki/Invisible-Block-Tool)
+[Invisible Block Spawner NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Invisible-Block-Tool)
 
-[Invisible Wall Creator](https://github.com/Zet0rz/nzombies/wiki/Invisible-Wall-Tool)
+[Invisible Wall Creator NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Invisible-Wall-Tool)
 
-[Easter Egg Placer](https://github.com/Zet0rz/nzombies/wiki/Easter-Egg-Tool)
+[Easter Egg Placer NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Easter-Egg-Tool)
 
-[Map Settings](https://github.com/Zet0rz/nzombies/wiki/Map-Settings-Tool)
+[Map Settings NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Map-Settings-Tool)
 
-[Prop Remover](https://github.com/Zet0rz/nzombies/wiki/Prop-Remover-Tool)
+[Prop Remover NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Prop-Remover-Tool)
 
 ### Advanced Tools (OLD, NEEDS UPDATE)
 
-[Nav Editor](https://github.com/Zet0rz/nzombies/wiki/Nav-Editor-Tool)
+[Nav Editor NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Nav-Editor-Tool)
 
-[Nav Locker Tool](https://github.com/Zet0rz/nzombies/wiki/Nav-Locker-Tool)
+[Nav Locker Tool NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Nav-Locker-Tool)
 
-[Spawn Test Zombie](https://github.com/Zet0rz/nzombies/wiki/Test-Zombie-Tool)
+[Spawn Test Zombie NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Test-Zombie-Tool)
 
-[Traps & Buttons](https://github.com/Zet0rz/nzombies/wiki/Traps,-Buttons-and-Logic-Gates)
+[Traps & Buttons NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Traps,-Buttons-and-Logic-Gates)
 
 ### Other
 
-[List Of Maps](https://github.com/Zet0rz/nzombies/wiki/List-Of-All-Configured-Maps)
+[List Of Maps NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/List-Of-All-Configured-Maps)
 
 ### Dev & Debug
 
-[Conflicts & Incompatibilities](https://github.com/Zet0rz/nzombies/wiki/Finding-Conflicts-&-Known-Incompatibilities)
+[Conflicts & Incompatibilities NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Finding-Conflicts-&-Known-Incompatibilities)
 
-[Weapon Modifiers & Attributes](https://github.com/Zet0rz/nzombies/wiki/Weapon-Modifications-&-Attributes)
+[Weapon Modifiers & Attributes NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Weapon-Modifications-&-Attributes)
 
-[Scripting Custom Perks](https://github.com/Zet0rz/nzombies/wiki/Custom-Perks)
+[Scripting Custom Perks NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Custom-Perks)
 
-[Scripting Custom Bosses](https://github.com/Zet0rz/nzombies/wiki/Custom-Bosses)
+[Scripting Custom Bosses NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Custom-Bosses)
 
-[Scripting Custom Zombies](https://github.com/Zet0rz/nzombies/wiki/Custom-Zombies)
+[Scripting Custom Zombies NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Custom-Zombies)
 
-[Available Hooks](https://github.com/Zet0rz/nzombies/wiki/Available-Hooks)
+[Available Hooks NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Available-Hooks)
 
-[Map Script Reference & Snippets](https://github.com/Zet0rz/nzombies/wiki/Map-Script-Reference-Snippets)
+[Map Script Reference & Snippets NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Map-Script-Reference-Snippets)
