@@ -104,3 +104,34 @@ This option is a dropdown containing all perks from the gamemode. Picking one ma
 ![](https://i.imgur.com/L5sRg2G.png)
 
 *Electric Cherry perk machine.*  
+
+
+### Elemental Pop
+
+**Cost:** 3000   
+**Description:**  Elemental Pop when owned, will give your weapon a 20% chance to cause **1** the following effects:  
+   
+**Radiation:** Zombies hit have 7% of their HP removed.  
+**Slowburn:** Zombies hit are ignited based on weapon damage.  
+**Plasma:** Zombies hit are slowed by 25%.
+**Shock:** Zombies hit take 1.3x additional damage and the shock spreads to zombies in a 150HU radius.  
+**Poison:**  Zombies hit take 1.2x additional damage, if this kills the zombie, it explodes into a nova cloud that damages both zombies and players that walk through it.  
+**Acid:** Zombies hit have a 25% chance to be instakilled.  Zombies instakilled by this melt into a puddle of damaging acid. The acid puddle will not melt other zombies into more puddles of acid.  
+**Antimatter:** Zombies hit explode violently dealing 10% of their health as damage to other zombies.  
+   
+**Upgrade:**  Increased chance for more powerful effects such as Acid and Antimatter.  
+
+![](https://i.imgur.com/f3a5DSk.png)
+
+*Elemental Pop perk machine. The model/texture is a placeholder.*  
+
+
+### Explosive Everclear
+
+**Cost:** 3000  
+**Description:** Explosive everclear when owned, will give you a chance to cause a large explosion when killing a zombie. Explosion origin is where the zombie is killed.  
+**Upgrade:** Increases chance that an explosion will occur.  The explosion also has increased damage.  
+
+![](https://i.imgur.com/GQqipuB.png)
+
+*Explosive Everclear perk machine.*  
