@@ -56,7 +56,7 @@
 
 ### Other
 
-[List Of Maps NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/List-Of-All-Configured-Maps)
+[List Of Maps](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/List-of-Configs)
 
 ### Dev & Debug
 
