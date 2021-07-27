@@ -21,7 +21,7 @@ Allows you to set how many points players spawn with. By default this is 500 and
 
 - __Easter Egg Song URL__
 
-The URL to the song played when all Easter Egg Dolls placed by the [Easter Egg Placer](https://github.com/Zet0rz/nzombies/wiki/Easter-Egg-Tool) has been found and used. The URL must be from Soundcloud. Example: `https://soundcloud.com/darkwebside/115-elena-siegman-call-of-duty`
+The URL to the song played when all Easter Egg Dolls placed by the [Easter Egg Placer](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Easter-Egg-Tool) has been found and used. The URL must be from Soundcloud. Example: `https://soundcloud.com/darkwebside/115-elena-siegman-call-of-duty`
 
 - __Includes Map Script?__ _(Advanced)_
 
