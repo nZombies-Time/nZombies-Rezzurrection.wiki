@@ -8,8 +8,6 @@
 
 [Good Map Practices](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Good-Map-Practices)
 
-[Navmesh Creation & Editing](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Navmesh-Creation-and-Editing)
-
 [Creating a Map Script](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Map-Scripting) _(Advanced)_
 
 [Uploading and Sharing](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Uploading-to-the-Workshop-and-Sharing)
@@ -44,9 +42,11 @@
 
 [Prop Remover](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Prop-Remover-Tool)
 
-### Advanced Tools (OLD, NEEDS UPDATE)
+### THE NAVMESH
 
-[Nav Editor NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Nav-Editor-Tool)
+[Navmesh Creation & Editing](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Navmesh-Creation-and-Editing)
+
+[Nav Editor](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Nav-Editor-Tool)
 
 [Nav Locker Tool NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Nav-Locker-Tool)
 
