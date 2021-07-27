@@ -1,5 +1,6 @@
-# As the Title Suggests
-To be kept in alphabetical order, all known maps that have config files on gamemode launch (either on workshop or included with the gamemode).
+# This list is old and needs updates
+## As the Title Suggests
+All known maps that have config files. (either on workshop or included with the gamemode).
 
 _If you wish to add your own map to the list, please use this template line:_
 * [Name (map_name)](link)
