@@ -64,12 +64,12 @@
 
 [Weapon Modifiers & Attributes](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Weapon-Modifications-and-Attributes)
 
-[Scripting Custom Perks NEED UPDATE](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Custom-Perks)
+[Scripting Custom Perks](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Custom-Perks)
 
-[Scripting Custom Bosses NEED UPDATE](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Custom-Bosses)
+[Scripting Custom Bosses](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Custom-Bosses)
 
-[Scripting Custom Zombies NEED UPDATE](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Custom-Zombies)
+[Scripting Custom Zombies](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Custom-Zombies)
 
-[Available Hooks NEED UPDATE](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Available-Hooks)
+[Available Hooks](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Available-Hooks)
 
 [Map Script Reference & Snippets](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Map-Script-Reference-Snippets)
