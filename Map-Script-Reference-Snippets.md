@@ -240,7 +240,7 @@ Buildable Tables are accessed by creating entities of the class _buildable_table
 ```Lua
 workbench:AddValidCraft("id", table)
 ```
-Adds a craftable item to this workbench's list of things that can be crafted at it. Takes a table containing crafting data, see [Creating a Buildable](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced#creating-a-buildable).
+Adds a craftable item to this workbench's list of things that can be crafted at it. Takes a table containing crafting data, see [Creating a Buildable](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Map-Scripting#creating-a-buildable).
 
 ***
 
