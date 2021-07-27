@@ -93,3 +93,14 @@ This option is a dropdown containing all perks from the gamemode. Picking one ma
 ![](https://i.imgur.com/ydHBwvo.png)
 
 *Double Tap II perk machine.*  
+
+
+### Electric Cherry
+
+**Cost:** 2000  
+**Description:** Electric Cherry when owned, will cause you to emit a large electric AOE (Area of Effect) around you when you reload. Damage is based on how many rounds you have left in your gun. More rounds left = Less damage. Less rounds left = More damage.  Damage is also further scaled based on how much damage your gun does. More damage = More powerful AOE.
+**Upgrade:** N/A? Increased range and bonus electricity damage from sources other than Electric Cherry.  
+
+![](https://i.imgur.com/L5sRg2G.png)
+
+*Electric Cherry perk machine.*  
