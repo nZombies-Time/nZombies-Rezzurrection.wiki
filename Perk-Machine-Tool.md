@@ -28,6 +28,7 @@ This option is a dropdown containing all perks from the gamemode. Picking one ma
 ### Amish Ale
 
 **Cost:** 1000  
+**Upgrade Cost:** 2000  
 **Description:** A joke perk turned actual perk.  Amish Ale when owned will cause the player to gain 30 points per repaired barricade board rather than 10 points per repaired board.  
 **Upgrade:** You gain a random chance to get 115 points from a repaired board. 
 
@@ -39,6 +40,7 @@ This option is a dropdown containing all perks from the gamemode. Picking one ma
 ### Danger Costa-Rican
 
 **Cost:** 2000  
+**Upgrade Cost:** 4000  
 **Description:** Danger Costa-Rican when owned will double the damage of any weapon that does DMG_BLAST.  Basically, any explosive weapon.  
 **Upgrade:** Instead of double damage, you now do four times the explosive damage.
 
@@ -50,6 +52,7 @@ This option is a dropdown containing all perks from the gamemode. Picking one ma
 ### Deadshot Daiquiri
 
 **Cost:** 2000  
+**Upgrade Cost:** 4000  
 **Description:** Deadshot when owned will, upon zombie headshot, cause a zombie's head to explode for 200 damage with a 20% chance to proc. The radius of the explosion is roughly half the radius of widow's wine's web explosion.  
 **Upgrade:**  Headshot explosion damage increased to 666 and proc chance increase to 33%.
 
@@ -98,8 +101,8 @@ This option is a dropdown containing all perks from the gamemode. Picking one ma
 ### Electric Cherry
 
 **Cost:** 2000  
-**Description:** Electric Cherry when owned, will cause you to emit a large electric AOE (Area of Effect) around you when you reload. Damage is based on how many rounds you have left in your gun. More rounds left = Less damage. Less rounds left = More damage.  Damage is also further scaled based on how much damage your gun does. More damage = More powerful AOE.
-**Upgrade:** N/A? Increased range and bonus electricity damage from sources other than Electric Cherry.  
+**Description:** Electric Cherry when owned, will cause you to emit a large electric AOE (Area of Effect) around you when you reload. Damage is based on how many rounds you have left in your gun. More rounds left = Less damage. Less rounds left = More damage.  Damage is also further scaled based on how much damage your gun does. More damage = More powerful AOE.  
+**Upgrade:** N/A  
 
 ![](https://i.imgur.com/L5sRg2G.png)
 
@@ -108,7 +111,8 @@ This option is a dropdown containing all perks from the gamemode. Picking one ma
 
 ### Elemental Pop
 
-**Cost:** 3000   
+**Cost:** 3000  
+**Upgrade Cost:** 6000  
 **Description:**  Elemental Pop when owned, will give your weapon a 20% chance to cause **1** the following effects:  
    
 **Radiation:** Zombies hit have 7% of their HP removed.  
@@ -129,6 +133,7 @@ This option is a dropdown containing all perks from the gamemode. Picking one ma
 ### Explosive Everclear
 
 **Cost:** 3000  
+**Upgrade Cost:** 6000  
 **Description:** Explosive everclear when owned, will give you a chance to create a large fire trap when killing a zombie. Fire trap origin is where the zombie is killed.  
 **Upgrade:** Increases chance that a fire trap is created.  The fire trap also has increased damage.  
 
@@ -151,6 +156,7 @@ This option is a dropdown containing all perks from the gamemode. Picking one ma
 ### Juggernog
 
 **Cost:** 2500  
+**Upgrade Cost:** 5000  
 **Description:** Juggernog when owned, will increase player health to 250hp.  This health increase is lost upon going down.  
 **Upgrade:** Further increases player health to 350hp.  
 
@@ -162,6 +168,7 @@ This option is a dropdown containing all perks from the gamemode. Picking one ma
 ### Juicer's Gin
 
 **Cost:** 2000  
+**Upgrade Cost:** 4000  
 **Description:** Juicer's Gin when owned, will grant everyone 2 more perk slots.  
 **Upgrade:** Gives everyone 1 more perk slot.  
 
@@ -184,6 +191,7 @@ This option is a dropdown containing all perks from the gamemode. Picking one ma
 ### Napalm Nectar
 
 **Cost:** 2000  
+**Upgrade Cost:** 4000  
 **Description:** Napalm Nectar when owned, will cause the player to deal double fire damage and grants the player fire damage immunity.  
 **Upgrade:** Grants the player a 20% chance to ignite any zombie they damage.  
 
