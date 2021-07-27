@@ -34,7 +34,7 @@
 
 [Electricity Switch Placer](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Electricity-Tool)
 
-[Invisible Block Spawner NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Invisible-Block-Tool)
+[Invisible Block Spawner NEED UPDATE](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Invisible-Block-Tool)
 
 [Invisible Wall Creator NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Invisible-Wall-Tool)
 
