@@ -24,6 +24,14 @@ This option is a dropdown containing all perks from the gamemode. Picking one ma
 - Right Click: Remove the Perk Machine you're looking at.
 - Reload: Update the Perk Machine to the one set in the interface.
 
+# Table of Contents
+- [Amish Ale](#amish-ale)
+- [Danger Costa-Rican](#danger-costa-rican)
+- []()
+- []()
+- []()
+- []()
+- []()
 ## Perks and Gallery
 ### Amish Ale
 
@@ -216,13 +224,13 @@ This option is a dropdown containing all perks from the gamemode. Picking one ma
 
 ### PHD Flopper
 
-**Cost:**  
-**Description:**   
-**Upgrade:**   
+**Cost:** 2000  
+**Description:** PhD Flopper when owned, will make the player immune to their own explosive damage.  
+**Upgrade:** N/A  
 
-![](https://i.imgur.com/k7lddmz.png)
+![](https://i.imgur.com/OlbPdR0.png)
 
-* perk machine.*  
+*PhD Flopper perk machine.*  
 
 
 ### Quick Revive
