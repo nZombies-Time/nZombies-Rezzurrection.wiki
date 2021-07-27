@@ -1,8 +1,8 @@
 # Perk Machine Placer
 The Perk Machine Placer allows you to place down Perk Machines that give the player various useful effects when bought by players. Pack-a-Punch is counted as a Perk Machine in this tool. Their prices are always fixed and cannot be changed, only which perk it is can be changed. This tool does not require Advanced Mode and will not get any extra options from it.  
 
-Despite not having any advanced options, perks do have one option listed in the map 
-settings menu. That option is: **Perk Upgrades?**  You can view perks and their upgrades [Here](#perks-and-gallery) 
+Despite not having any advanced options, perks do have one option listed in the [Map 
+Settings]() menu. That option is: **Perk Upgrades?**  You can view perks and their upgrades [Here](#perks-and-gallery) 
 
 
 
