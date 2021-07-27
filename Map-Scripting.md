@@ -115,7 +115,7 @@ local item = nzItemCarry:CreateCategory("id")
 ```
 _Provide a unique ID for each item that needs to be treated seperately._
 
-The object can then be manipulated with a set of functions _(See [Reference/ItemCarry](https://github.com/Zet0rz/nzombies/wiki/Map-Script-Reference-Snippets#ItemCarry))_. After setting all desired variables, call this function to network it:
+The object can then be manipulated with a set of functions _(See [Reference/ItemCarry](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Map-Script-Reference-Snippets#ItemCarry))_. After setting all desired variables, call this function to network it:
 ```Lua
 item:Update()
 ```
