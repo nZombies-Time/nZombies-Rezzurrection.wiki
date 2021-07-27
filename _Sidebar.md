@@ -42,6 +42,8 @@
 
 [Prop Remover](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Prop-Remover-Tool)
 
+[Spawn Test Zombie](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Test-Zombie-Tool)
+
 ### THE NAVMESH
 
 [Navmesh Creation & Editing](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Navmesh-Creation-and-Editing)
