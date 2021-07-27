@@ -1,5 +1,5 @@
 # Random Box Spawnpoint
-The Random Box (also known as the Mystery Box) is one of the most iconic entities in CoD Zombies. It is a box that gives a random weapon for 950 points. The boxes created by this tool mark where the random box can spawn, as well as where it can move to when a teddy appears. The spawnpoints are not visible during gameplay, and an actual box will only appear at one point at any given time. The tool does not require Advanced Mode and does not have any extra options when Advanced Mode is enabled. Random boxes also have multiple different skins found in the [Map Settings.]()
+The Random Box (also known as the Mystery Box) is one of the most iconic entities in CoD Zombies. It is a box that gives a random weapon for 950 points. The boxes created by this tool mark where the random box can spawn, as well as where it can move to when a teddy appears. The spawnpoints are not visible during gameplay, and an actual box will only appear at one point at any given time. The tool does not require Advanced Mode and does not have any extra options when Advanced Mode is enabled. Random boxes also have multiple different skins found in the [Map Settings.](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Map-Settings)
 
 ![The tool's interface](https://i.imgur.com/ln23lH4.png)
 
