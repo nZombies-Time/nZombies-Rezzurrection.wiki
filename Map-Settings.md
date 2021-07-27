@@ -91,12 +91,14 @@ If checked, will use the perk upgrade system ingame.  See [This Page]() for more
 
 ### Extra Enemy Settings
 _(Advanced)_  
+WIP  
 ![](https://i.imgur.com/G6bYhoi.png)  
 **THIS AREA IS A WIP AND I WILL FILL IT OUT WHEN I ACTUALLY UNDERSTAND HOW IT WORKS -CehkUrPrvldge the local wiki dude**
 
 
 
 ### Font Settings
+nZombies Rezzurrected allows you to change almost any font in the mode to many preset fonts. Below you will find descriptions of all of the settings.  
 ![](https://i.imgur.com/XwXnEGS.png)  
 *All of these settings in this menu are personal preference. Use whatever you want!*
 
@@ -131,6 +133,7 @@ Changes the thickness of all of the fonts.
    
    
 ### Anti-Cheat
+nZombies Rezzurrected has a robust anti-cheat system that prevents most instances of players breaking out of maps. Below you will find descriptions of all of the anti-cheat features.  
 ![](https://i.imgur.com/lRABgpy.png)  
 *The Anti-Cheat menu.*  
 
@@ -161,15 +164,44 @@ Amount of seconds before a cheating player is teleported.
 
 
 ### Random Box Weapons
-_(Advanced)_
+_(Advanced)_  
+![](https://i.imgur.com/qcNhI7G.png)  
+_A Random Box list including the "More weapon options menu."_  
 
 This tab has a list of all weapons that can be gotten in the Random Box. This allows you to set which weapons players can get after buying the Random Box. Each weapon is displayed in the scroll list, showing their category in the brackets. Pressing the red button will remove a weapon from the list. There is a dropdown allowing you to select a weapon from all the ones installed. Pressing the __Add__-button will then add that weapon to the list. Pressing the __More__-button will open a new window with even more options, allowing you to add or remove all weapons by __Category__ or __prefix__, remove all, add all, or reload from the server.
 
 Pressing the __Submit__-button uploads the list to the server, along with all other Map Settings set in the other tabs. By default, this list will containt __all weapons with a valid world model that has not been blacklisted__. 
 
-### Wunderfizz Perks
-_(Advanced)_
 
+
+### Custom Sounds
+WIP  
+![](https://i.imgur.com/QJ5FIYL.png)   
+*The custom sound settings menu as seen when you first open it.*  
+
+
+
+### Eye Color
+You can set the eye color here.  The dropdown at the bottom has presets.  
+![](https://i.imgur.com/SP10RWO.png)  
+*The color picker with custom eye color. Get creative!*  
+
+### Box Color
+You can set the box sky light color here.  The dropdown box at the bottom has color presets.  
+![](https://i.imgur.com/sUbxAH0.png)  
+*The color picker with default box light color. Get creative!*  
+
+### Font Color
+You can set the font color here.  The dropdown at the bottom has color presets.  
+![](https://i.imgur.com/shQZbED.png)  
+*The color picker with custom font color. Get creative!*  
+
+
+### Wunderfizz Perks
+_(Advanced)_  
+![](https://i.imgur.com/ZH1NQLm.png)  
+_The Wunderfizz Perks list with all base perks enabled._  
+   
 This list contains all perks installed on the server. Next to all of them are tickboxes. Enabling these will make the perk available in the Wunderfizz Machine. This allows you to completely remove a perk fully from a config. By default, __all perks will be enabled__.
 
 ### Tips and Tricks
@@ -177,16 +209,3 @@ This list contains all perks installed on the server. Next to all of them are ti
 - An empty or not yet saved Random Box list will assume default behaviour, and allow all weapons with valid world models that are not blacklisted
 - An empty Wunderfizz List will enable all perks
 - When enabling Gamemode Extensions, the individual entities can be removed with the [Prop Remover Tool](https://github.com/Zet0rz/nzombies/wiki/Prop-Remover-Tool)'s Reload function
-
-### Gallery
-![](http://i.imgur.com/Ag3sXTO.png)
-
-_A default Random Box list._
-
-![](http://i.imgur.com/v7p9EkA.png)
-
-_The Wunderfizz Perks list with all base perks enabled._
-
-![](http://i.imgur.com/LEeX1gf.png)
-
-_The More Weapons Options from the Random Box List, showing the dropdown of Prefixes._
