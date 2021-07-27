@@ -23,7 +23,7 @@ _For guides on how these utilities work, see [Map Scripting](https://github.com/
 
 # Item Carry System
 
-_See [Item Carry System](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced#item-carry-system)._
+_See [Item Carry System](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Map-Scripting#item-carry-system)._
 
 ***
 
