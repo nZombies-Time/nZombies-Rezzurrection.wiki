@@ -62,7 +62,7 @@
 
 [Conflicts & Incompatibilities](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Finding-Conflicts-and-Known-Incompatibilities)
 
-[Weapon Modifiers & Attributes NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Weapon-Modifications-&-Attributes)
+[Weapon Modifiers & Attributes](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Weapon-Modifications-and-Attributes)
 
 [Scripting Custom Perks NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Custom-Perks)
 
