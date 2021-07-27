@@ -83,10 +83,10 @@ This means that you can script anything you want into it, even an entire gamemod
 
 - __Utilize the various nZombies map script features__
 
-You can use the nzEE.Major system to make a multi-step Easter Egg, use nz_script_soulcatchers, create items players can find and pick up, or even add buildables such as the shield! See below to learn how to do these things, or [Reference/Copy-paste Snippets]() for quick reference and templates.
+You can use the nzEE.Major system to make a multi-step Easter Egg, use nz_script_soulcatchers, create items players can find and pick up, or even add buildables such as the shield! See below to learn how to do these things, or [Reference/Copy-paste Snippets](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Map-Script-Reference-Snippets) for quick reference and templates.
 
 ***
-### [Reference/Copy-paste Snippets](https://github.com/Zet0rz/nzombies/wiki/Map-Script-Reference-Snippets)
+### [Reference/Copy-paste Snippets](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Map-Script-Reference-Snippets)
 
 # Advanced Scripting
 
@@ -96,10 +96,10 @@ This page contains guides on how to use the various nZombies-specific scripting 
 
 # Table of Contents
 
-- [Item Carry System](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced#item-carry-system)
-- [Buildables](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced#buildables)
-- [Step-based Easter Eggs](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced#item-carry-system)
-- [Round](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced#item-carry-system)
+- [Item Carry System](#item-carry-system)
+- [Buildables](#buildables)
+- [Step-based Easter Eggs](#item-carry-system)
+- [Round](#item-carry-system)
 
 ***
 
