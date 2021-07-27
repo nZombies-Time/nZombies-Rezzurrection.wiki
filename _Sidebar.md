@@ -46,9 +46,9 @@
 
 [Navmesh Creation & Editing](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Navmesh-Creation-and-Editing)
 
-[Nav Editor](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Nav-Editor-Tool)
+[Nav Editor NEEDS TO BE WRITTEN](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Nav-Editor-Tool)
 
-[Nav Locker Tool NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Nav-Locker-Tool)
+[Nav Locker Tool](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Nav-Locker-Tool)
 
 [Spawn Test Zombie NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Test-Zombie-Tool)
 
