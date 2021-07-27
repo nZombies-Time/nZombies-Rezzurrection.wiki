@@ -44,6 +44,8 @@
 
 [Spawn Test Zombie](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Test-Zombie-Tool)
 
+[Traps & Buttons](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Traps,-Buttons,-and-Logic-Gates) _Advanced_
+
 ### THE NAVMESH
 
 [Navmesh Creation & Editing](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Navmesh-Creation-and-Editing)
@@ -51,8 +53,6 @@
 [Nav Editor NEEDS TO BE WRITTEN](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Nav-Editor-Tool)
 
 [Nav Locker Tool](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Nav-Locker-Tool)
-
-[Traps & Buttons NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Traps,-Buttons-and-Logic-Gates)
 
 ### Other
 
