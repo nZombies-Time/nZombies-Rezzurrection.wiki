@@ -36,7 +36,7 @@
 
 [Invisible Block Spawner NEED UPDATE](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Invisible-Block-Tool)
 
-[Invisible Wall Creator NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Invisible-Wall-Tool)
+[Invisible Wall Creator NEED UPDATE](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Invisible-Wall-Tool)
 
 [Easter Egg Placer NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Easter-Egg-Tool)
 
