@@ -13,7 +13,7 @@ Allows you to set which weapon players spawn with. If none is set, players will 
 
 - __Starting Knife__
 
-Allows you to set the knife the players spawn with.  If none is set, players will always spawn with whatever is defined in the `???` file (Default: nz_knife_boring).
+Allows you to set the knife the players spawn with.  If none is set, players will always spawn with whatever is defined in the `config/sh_constructor.lua` file (Default: nz_knife_boring).
 
 - __Starting Points__
 
@@ -208,4 +208,4 @@ This list contains all perks installed on the server. Next to all of them are ti
 
 - An empty or not yet saved Random Box list will assume default behaviour, and allow all weapons with valid world models that are not blacklisted
 - An empty Wunderfizz List will enable all perks
-- When enabling Gamemode Extensions, the individual entities can be removed with the [Prop Remover Tool](https://github.com/Zet0rz/nzombies/wiki/Prop-Remover-Tool)'s Reload function
+- When enabling Gamemode Extensions, the individual entities can be removed with the [Prop Remover Tool](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Prop-Remover-Tool)'s Reload function
