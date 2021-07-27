@@ -28,7 +28,7 @@ This option is a dropdown containing all perks from the gamemode. Picking one ma
 ### Amish Ale
 
 **Cost:** 1000  
-**Description:** A joke perk turned actual perk.  This perk when owned will cause the player to gain 30 points per repaired barricade board rather than 10 points per repaired board.  
+**Description:** A joke perk turned actual perk.  Amish Ale when owned will cause the player to gain 30 points per repaired barricade board rather than 10 points per repaired board.  
 **Upgrade:** You gain a random chance to get 115 points from a repaired board. 
 
 ![](https://i.imgur.com/ynZ3nXY.png)
@@ -39,7 +39,7 @@ This option is a dropdown containing all perks from the gamemode. Picking one ma
 ### Danger Costa-Rican
 
 **Cost:** 2000  
-**Description:** This perk when owned will double the damage of any weapon that does DMG_BLAST.  Basically, any explosive weapon.  
+**Description:** Danger Costa-Rican when owned will double the damage of any weapon that does DMG_BLAST.  Basically, any explosive weapon.  
 **Upgrade:** Instead of double damage, you now do four times the explosive damage.
 
 ![](https://i.imgur.com/9eSOV3Q.png)
@@ -50,9 +50,35 @@ This option is a dropdown containing all perks from the gamemode. Picking one ma
 ### Deadshot Daiquiri
 
 **Cost:** 2000  
-**Description:** This perk when owned will, upon zombie headshot, cause a zombie's head to explode for 200 damage with a 20% chance to proc. The radius of the explosion is roughly half the radius of widow's wine's web explosion.  
+**Description:** Deadshot when owned will, upon zombie headshot, cause a zombie's head to explode for 200 damage with a 20% chance to proc. The radius of the explosion is roughly half the radius of widow's wine's web explosion.  
 **Upgrade:**  Headshot explosion damage increased to 666 and proc chance increase to 33%.
 
 ![](https://i.imgur.com/oLX8cXN.png)
 
 *Deadshot Daiquiri perk machine.*
+
+
+### Der Wunderfizz
+
+**Cost:** 1500  
+**Description:** Der Wunderfizz works differently than other perk machines.  Instead of getting a specific perk from the machine as you normally would, when you buy Der Wunderfizz, the machine rolls a random perk based on what perks you have set to appear in the machine. You can set what perks you want to appear in this machine in your [Map Settings.]()  
+**Upgrade:** N/A  
+
+![](https://i.imgur.com/MrvFHRy.png)
+
+*Der wunderfizz without power or when the orb is at another Der Wunderfizz machine.*  
+
+![](https://i.imgur.com/Qk2ezWF.png)
+
+*Der Wunderfizz while the power is on and the orb is currently in the machine.*  
+
+
+### Double Tap
+
+**Cost:** 2000  
+**Description:** Double Tap when owned, will increase your firerate by 25%.  Stacks with Double Tap 2 for a total firerate increase of 40%.  
+**Upgrade:** N/A  
+
+![](https://i.imgur.com/Yfrq8bF.png)
+
+*Double Tap perk machine.*  
