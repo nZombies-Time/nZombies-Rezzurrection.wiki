@@ -76,9 +76,20 @@ This option is a dropdown containing all perks from the gamemode. Picking one ma
 ### Double Tap
 
 **Cost:** 2000  
-**Description:** Double Tap when owned, will increase your firerate by 25%.  Stacks with Double Tap 2 for a total firerate increase of 40%.  
+**Description:** Double Tap when owned, will increase your firerate by 25%.  Stacks with Double Tap II for a total firerate increase of 40%.  
 **Upgrade:** N/A  
 
 ![](https://i.imgur.com/Yfrq8bF.png)
 
 *Double Tap perk machine.*  
+
+
+### Double Tap II
+
+**Cost:** 2000  
+**Description:** Double Tap II when owned, will increase firerate by 10% and double damage to bullet based weapons. Stacks with Double Tap for a total firerate increase of 40%.  
+**Upgrade:** N/A  
+
+![](https://i.imgur.com/ydHBwvo.png)
+
+*Double Tap II perk machine.*  
