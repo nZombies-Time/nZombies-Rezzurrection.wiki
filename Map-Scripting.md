@@ -90,7 +90,7 @@ You can use the nzEE.Major system to make a multi-step Easter Egg, use nz_script
 
 # Advanced Scripting
 
-This page contains guides on how to use the various nZombies-specific scripting features and entities. For quick reference and templates, see [Reference/Copy-paste Snippets](https://github.com/Zet0rz/nzombies/wiki/Map-Script-Reference-Snippets). For guide on how to setup the map script itself, see [Map Scripting](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting).
+This page contains guides on how to use the various nZombies-specific scripting features and entities. For quick reference and templates, see [Reference/Copy-paste Snippets](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Map-Script-Reference-Snippets). For guide on how to setup the map script itself, refer to the beginning of this page.
 
 ***
 
