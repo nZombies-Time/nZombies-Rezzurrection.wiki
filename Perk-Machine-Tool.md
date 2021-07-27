@@ -135,3 +135,204 @@ This option is a dropdown containing all perks from the gamemode. Picking one ma
 ![](https://i.imgur.com/GQqipuB.png)
 
 *Explosive Everclear perk machine.*  
+
+
+### Gobbledumb(April Fools)
+
+**Cost:** 500  
+**Description:** A joke machine that gives you various horrible effects when used.  
+**Upgrade:** N/A  
+
+![](https://i.imgur.com/k7lddmz.png)
+
+*The Gobbledumb machine.*  
+
+
+### Juggernog
+
+**Cost:** 2500  
+**Description:** Juggernog when owned, will increase player health to 250hp.  This health increase is lost upon going down.  
+**Upgrade:** Further increases player health to 350hp.  
+
+![](https://i.imgur.com/bkbEZWd.png)
+
+*Juggernog perk machine.*  
+
+
+### Juicer's Gin
+
+**Cost:** 2000  
+**Description:** Juicer's Gin when owned, will grant everyone 2 more perk slots.  
+**Upgrade:** Gives everyone 1 more perk slot.  
+
+![](https://i.imgur.com/ZioA8Bh.png)
+
+*Juicer's Gin perk machine.*  
+
+
+### Mule Kick
+
+**Cost:** 4000  
+**Description:** Mule Kick when owned, will grant the player 1 extra weapon slot.  The weapon in this slot is lost upon going down.  
+**Upgrade:** N/A  
+
+![](https://i.imgur.com/trC684Z.png)
+
+*Mule Kick perk machine.*  
+
+
+### Napalm Nectar
+
+**Cost:** 2000  
+**Description:** Napalm Nectar when owned, will cause the player to deal double fire damage and grants the player fire damage immunity.  
+**Upgrade:** Grants the player a 20% chance to ignite any zombie they damage.  
+
+![](https://i.imgur.com/cJ6IDWt.png)
+
+*Napalm Nectar perk machine.*  
+
+
+### Pack-a-Punch
+
+**Cost:** 5000  
+**RePaP Cost:** 2000    
+**Description:** While not a perk itself, Pack-a-Punch(PaP) will boost a weapon's stats when used. A weapon must first be inserted into the machine and after a small delay it is ejected from the machine and must be picked back up before the machine pulls it back in and destroys it.  PaP behavior can be modified per weapon by using the [PaP Function.]()
+**Upgrade:** N/A
+
+![](https://i.imgur.com/2GtwseY.png)
+
+*The Pack-a-Punch machine.*  
+
+## WIP Entries
+
+
+### PHD Flopper
+
+**Cost:**  
+**Description:**   
+**Upgrade:**   
+
+![](https://i.imgur.com/k7lddmz.png)
+
+* perk machine.*  
+
+
+### Quick Revive
+
+**Cost:**  
+**Description:**   
+**Upgrade:**   
+
+![](https://i.imgur.com/k7lddmz.png)
+
+* perk machine.*  
+
+
+### Random-o-Politan
+
+**Cost:**  
+**Description:**   
+**Upgrade:**   
+
+![](https://i.imgur.com/k7lddmz.png)
+
+* perk machine.*  
+
+
+### Slasher's Sake
+
+**Cost:**  
+**Description:**   
+**Upgrade:**   
+
+![](https://i.imgur.com/k7lddmz.png)
+
+* perk machine.*  
+
+
+### Speed Cola
+
+**Cost:**  
+**Description:**   
+**Upgrade:**   
+
+![](https://i.imgur.com/k7lddmz.png)
+
+* perk machine.*  
+
+
+### Stamin-Up
+
+**Cost:**  
+**Description:**   
+**Upgrade:**   
+
+![](https://i.imgur.com/k7lddmz.png)
+
+* perk machine.*  
+
+
+### Tombstone Soda
+
+**Cost:**  
+**Description:**   
+**Upgrade:**   
+
+![](https://i.imgur.com/k7lddmz.png)
+
+* perk machine.*  
+
+
+### Vigor Rush
+
+**Cost:**  
+**Description:**   
+**Upgrade:**   
+
+![](https://i.imgur.com/k7lddmz.png)
+
+* perk machine.*  
+
+
+### Vulture Aid Elixer
+
+**Cost:**  
+**Description:**   
+**Upgrade:**   
+
+![](https://i.imgur.com/k7lddmz.png)
+
+* perk machine.*  
+
+
+### Wall Power Whiskey Sour
+
+**Cost:**  
+**Description:**   
+**Upgrade:**   
+
+![](https://i.imgur.com/k7lddmz.png)
+
+* perk machine.*  
+
+
+### Who's Who
+
+**Cost:**  
+**Description:**   
+**Upgrade:**   
+
+![](https://i.imgur.com/k7lddmz.png)
+
+* perk machine.*  
+
+
+### Widow's Wine
+
+**Cost:**  
+**Description:**   
+**Upgrade:**   
+
+![](https://i.imgur.com/k7lddmz.png)
+
+* perk machine.*  
