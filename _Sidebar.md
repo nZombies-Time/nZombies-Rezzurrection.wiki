@@ -32,7 +32,7 @@
 
 [Barricade Creator](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Barricade-Tool)
 
-[Electricity Switch Placer NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Electricity-Tool)
+[Electricity Switch Placer](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Electricity-Tool)
 
 [Invisible Block Spawner NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Invisible-Block-Tool)
 
