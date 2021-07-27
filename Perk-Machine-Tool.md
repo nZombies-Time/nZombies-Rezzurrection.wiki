@@ -59,7 +59,7 @@ This option is a dropdown containing all perks from the gamemode. Picking one ma
 **Cost:** 1000  
 **Upgrade Cost:** 2000  
 **Description:** A joke perk turned actual perk.  Amish Ale when owned will cause the player to gain 30 points per repaired barricade board rather than 10 points per repaired board.  
-**Upgrade:** You gain a random chance to get 115 points from a repaired board. 
+**Upgrade:** You gain a 20%chance to get 115 points from a repaired board. 
 
 ![](https://i.imgur.com/ynZ3nXY.png)
 
@@ -119,7 +119,7 @@ This option is a dropdown containing all perks from the gamemode. Picking one ma
 ### Double Tap II
 
 **Cost:** 2000  
-**Description:** Double Tap II when owned, will increase firerate by 10% and double damage to bullet based weapons. Stacks with Double Tap for a total firerate increase of 40%.  
+**Description:** Double Tap II when owned, will increase firerate by 10% and double damage to bullet based weapons. Stacks with Double Tap for a total firerate increase of 40%. Does not stack with Vigor Rush.
 **Upgrade:** N/A  
 
 ![](https://i.imgur.com/ydHBwvo.png)
@@ -240,8 +240,6 @@ This option is a dropdown containing all perks from the gamemode. Picking one ma
 
 *The Pack-a-Punch machine.*  
 
-## WIP Entries
-
 
 ### PHD Flopper
 
@@ -268,7 +266,7 @@ This option is a dropdown containing all perks from the gamemode. Picking one ma
 ### Random-o-Politan
 
 **Cost:** 5000  
-**Description:** Random-o-Politan when owned, will cause all of your weapons to lose their ability to reload. When you run out of ammo in your magazine and attempt to reload, your weapon will instead be replaced by a random weapon.  
+**Description:** Random-o-Politan when owned, will cause all of your weapons to lose their ability to reload. When you run out of ammo in your magazine and attempt to reload, your weapon will instead be replaced by a random weapon that is drawn from the mystery box loot table.
 **Upgrade:** N/A  
 
 ![](https://i.imgur.com/jYIVfpz.png)  
@@ -304,7 +302,7 @@ This option is a dropdown containing all perks from the gamemode. Picking one ma
 **Cost:** 2000  
 **Upgrade Cost:** 4000  
 **Description:** Stamin-Up when owned will increase your sprint speed.  
-**Upgrade:** Doubles player sprint speed.  
+**Upgrade:** Doubles player sprint speed bonus.  
 
 ![](https://i.imgur.com/458LpD8.png)
 
@@ -327,7 +325,7 @@ This option is a dropdown containing all perks from the gamemode. Picking one ma
 
 **Cost:** 2500  
 **Upgrade Cost:** 5000  
-**Description:** Vigor Rush when owned, will double the damage of bullet based weapons.  
+**Description:** Vigor Rush when owned, will double the damage of bullet based weapons. Does not stack with Double Tap II but takes priority over it. 
 **Upgrade:** Damage increase now works on all weapons.  
 
 ![](https://i.imgur.com/SwDxgbu.png)
