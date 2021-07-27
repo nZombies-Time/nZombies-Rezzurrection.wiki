@@ -42,7 +42,7 @@
 
 [Map Settings NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Map-Settings-Tool)
 
-[Prop Remover NEED UPDATE](https://github.com/Zet0rz/nzombies/wiki/Prop-Remover-Tool)
+[Prop Remover](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Prop-Remover-Tool)
 
 ### Advanced Tools (OLD, NEEDS UPDATE)
 
