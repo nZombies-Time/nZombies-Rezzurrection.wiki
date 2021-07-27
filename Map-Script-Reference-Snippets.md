@@ -224,7 +224,7 @@ gascanobject:Update()
 
 # Buildables
 
-_See [Buildables](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced#buildables)._
+_See [Buildables](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Map-Scripting#buildables)._
 
 ***
 
