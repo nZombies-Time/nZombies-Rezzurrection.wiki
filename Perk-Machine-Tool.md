@@ -2,7 +2,7 @@
 The Perk Machine Placer allows you to place down Perk Machines that give the player various useful effects when bought by players. Pack-a-Punch is counted as a Perk Machine in this tool. Their prices are always fixed and cannot be changed, only which perk it is can be changed. This tool does not require Advanced Mode and will not get any extra options from it.  
 
 Despite not having any advanced options, perks do have one option listed in the [Map 
-Settings]() menu. That option is: **Perk Upgrades?**  You can view perks and their upgrades [Here](#perks-and-gallery) 
+Settings]() menu. That option is: **Perk Upgrades?**  You can view perks and their upgrades in order [Here](#perks-and-gallery) or you can start at the [Table of Contents.](#table-of-contents)
 
 
 
@@ -42,7 +42,16 @@ This option is a dropdown containing all perks from the gamemode. Picking one ma
 - [Pack-a-Punch](#pack-a-punch)
 - [PhD Flopper](#phd-flopper)
 - [Quick Revive](#quick-revive)
-- []()
+- [Random-o-Politan](#random-o-politan)
+- [Slasher's Sake](#slashers-sake)
+- [Speed Cola](#speed-cola)
+- [Stamin-Up](#stamin-up)
+- [Tombstone Soda](#tombstone-soda)
+- [Vigor Rush](#vigor-rush)
+- [Vulture Aid Elixir](#vulture-aid-elixir)
+- [Wall Power Whiskey Sour](#wall-power-whiskey-sour)
+- [Who's Who](#whos-who)
+- [Widow's Wine](#widows-wine)
 
 ## Perks and Gallery
 ### Amish Ale
@@ -258,109 +267,114 @@ This option is a dropdown containing all perks from the gamemode. Picking one ma
 
 ### Random-o-Politan
 
-**Cost:**  
-**Description:**   
-**Upgrade:**   
+**Cost:** 5000  
+**Description:** Random-o-Politan when owned, will cause all of your weapons to lose their ability to reload. When you run out of ammo in your magazine and attempt to reload, your weapon will instead be replaced by a random weapon.  
+**Upgrade:** N/A  
 
-![](https://i.imgur.com/k7lddmz.png)
+![](https://i.imgur.com/jYIVfpz.png)  
 
-* perk machine.*  
+*Random-o-Politan perk machine.*  
 
 
 ### Slasher's Sake
 
-**Cost:**  
-**Description:**   
-**Upgrade:**   
+**Cost:** 6000  
+**Upgrade Cost:** 12000  
+**Description:** Slasher' Sake when owned, will replace your melee weapon with a katana that will instakill any non-boss enemy.  
+**Upgrade:** Melee weapons deal bonus damage to bosses.  
 
-![](https://i.imgur.com/k7lddmz.png)
+![](https://i.imgur.com/Ovknqay.png)  
 
-* perk machine.*  
+*Slasher's Sake perk machine.*  
 
 
 ### Speed Cola
 
-**Cost:**  
-**Description:**   
-**Upgrade:**   
+**Cost:** 3000  
+**Description:**  Speed Cola when owned, will increase your reload speed.   
+**Upgrade:** N/A  
 
-![](https://i.imgur.com/k7lddmz.png)
+![](https://i.imgur.com/GGw7gvk.png)  
 
-* perk machine.*  
+*Speed Cola perk machine.*  
 
 
 ### Stamin-Up
 
-**Cost:**  
-**Description:**   
-**Upgrade:**   
+**Cost:** 2000  
+**Upgrade Cost:** 4000  
+**Description:** Stamin-Up when owned will increase your sprint speed.  
+**Upgrade:** Doubles player sprint speed.  
 
-![](https://i.imgur.com/k7lddmz.png)
+![](https://i.imgur.com/458LpD8.png)
 
-* perk machine.*  
+*Stamin-Up perk machine.*  
 
 
 ### Tombstone Soda
 
-**Cost:**  
-**Description:**   
-**Upgrade:**   
+**Cost:** 2000  
+**Upgrade Cost:** 4000
+**Description:** Tombstone Soda when owned, will cause the player to drop a tombstone when they die (not when downed.) If you pick the tombstone up after you respawn, you will get all of you weapons and perks back minus tombstone.  
+**Upgrade:** If you die while you have the upgrade of this perk, you will receive a refund for both the upgrade and the original perk.  
 
-![](https://i.imgur.com/k7lddmz.png)
+![](https://i.imgur.com/XpDCSru.png)
 
-* perk machine.*  
+*Tombstone Soda perk machine.*  
 
 
 ### Vigor Rush
 
-**Cost:**  
-**Description:**   
-**Upgrade:**   
+**Cost:** 2500  
+**Upgrade Cost:** 5000  
+**Description:** Vigor Rush when owned, will double the damage of bullet based weapons.  
+**Upgrade:** Damage increase now works on all weapons.  
 
-![](https://i.imgur.com/k7lddmz.png)
+![](https://i.imgur.com/SwDxgbu.png)
 
-* perk machine.*  
+*Vigor Rush perk machine.*  
 
 
-### Vulture Aid Elixer
+### Vulture Aid Elixir
 
-**Cost:**  
-**Description:**   
-**Upgrade:**   
+**Cost:** 3000  
+**Upgrade Cost:** 6000  
+**Description:** Vulture Aid Elixir when owned, will cause zombies killed by the player who owns the perk to drop point bags and ammo boxes. Point bags and ammo boxes are only able to be picked up by the player who created them.  
+**Upgrade:** Increased point and ammo gain from Vulture Aid Elixir drops.  
 
-![](https://i.imgur.com/k7lddmz.png)
+![](https://i.imgur.com/Vb5yLP1.png)
 
-* perk machine.*  
+*Vulture Aid Elixir perk machine.*  
 
 
 ### Wall Power Whiskey Sour
 
-**Cost:**  
-**Description:**   
-**Upgrade:**   
+**Cost:** 8000  
+**Description:** Wall Power Whiskey Sour when owned, will cause any weapon bought from the wall to be Pack-A-Punched.  **NOTE: May currently be broken.**  
+**Upgrade:** N/A  
 
-![](https://i.imgur.com/k7lddmz.png)
+![](https://i.imgur.com/6781q45.png)
 
-* perk machine.*  
+*Wall Power Whiskey Sour perk machine.*  
 
 
 ### Who's Who
 
-**Cost:**  
-**Description:**   
-**Upgrade:**   
+**Cost:** 2000  
+**Description:** Who's Who when owned, will cause the player (upon being downed) to spawn in a duplicate body at a nearby [special spawn point]() with the map starting weapon. The player has a limited time to go revive their original body or else it dies (thus losing everything that the body had on it) and is now stuck with the duplicate body.
+**Upgrade:** N/A  
 
-![](https://i.imgur.com/k7lddmz.png)
+![](https://i.imgur.com/mv4K7gw.png)
 
-* perk machine.*  
+*Who's Who perk machine.*  
 
 
 ### Widow's Wine
 
-**Cost:**  
-**Description:**   
-**Upgrade:**   
+**Cost:** 4000  
+**Description:** Widow's Wine when owned, will convert the player's grenades into web grenades. If the player is hit by a zombie, one of the grenades will be consumed and go off causing a web explosion centered on the player that damages and slows nearby zombies.  Grenades thrown by the player are sticky and have the same effect as being hit.  
+**Upgrade:** N/A  
 
-![](https://i.imgur.com/k7lddmz.png)
+![](https://i.imgur.com/uDtPqxH.png)
 
-* perk machine.*  
+*Widow's Wine perk machine.*  
