@@ -48,8 +48,8 @@ This option is a dropdown containing all perks from the gamemode. Picking one ma
 ### Deadshot Daiquiri
 
 **Cost:** 2000  
-**Description:** This perk when owned will, upon zombie headshot, cause a zombie's head to explode for 200 damage with a 20% chance of proccing. The radius of the explosion is roughly half the radius of widow's wine's web explosion.  
-**Upgrade:**  Headshot explosion damage increased to 666 and chance of proccing increased to 33%.
+**Description:** This perk when owned will, upon zombie headshot, cause a zombie's head to explode for 200 damage with a 20% chance to proc. The radius of the explosion is roughly half the radius of widow's wine's web explosion.  
+**Upgrade:**  Headshot explosion damage increased to 666 and proc chance increase to 33%.
 
 ![](https://i.imgur.com/oLX8cXN.png)
 
