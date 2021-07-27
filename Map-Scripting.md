@@ -83,11 +83,9 @@ This means that you can script anything you want into it, even an entire gamemod
 
 - __Utilize the various nZombies map script features__
 
-You can use the nzEE.Major system to make a multi-step Easter Egg, use nz_script_soulcatchers, create items players can find and pick up, or even add buildables such as the shield! See [Advanced Map Scripting](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced) for guides on how to do these things, or [Reference/Copy-paste Snippets]() for quick reference and templates.
+You can use the nzEE.Major system to make a multi-step Easter Egg, use nz_script_soulcatchers, create items players can find and pick up, or even add buildables such as the shield! See below to learn how to do these things, or [Reference/Copy-paste Snippets]() for quick reference and templates.
 
 ***
-
-### [Advanced Map Scripting](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced)
 ### [Reference/Copy-paste Snippets](https://github.com/Zet0rz/nzombies/wiki/Map-Script-Reference-Snippets)
 
 # Advanced Scripting
