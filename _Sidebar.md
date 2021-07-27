@@ -50,7 +50,7 @@
 
 [Navmesh Creation & Editing](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Navmesh-Creation-and-Editing)
 
-[Nav Editor NEEDS TO BE WRITTEN](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Nav-Editor-Tool)
+[Nav Editor](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Nav-Editor-Tool)
 
 [Nav Locker Tool](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Nav-Locker-Tool)
 
