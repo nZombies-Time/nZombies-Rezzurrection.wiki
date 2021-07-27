@@ -28,7 +28,7 @@
 
 [Weapon Buy Placer](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Weapon-Buy-Tool)
 
-[Perk Machine Placer](https://github.com/Zet0rz/nzombies/wiki/Perk-Machine-Tool)
+[Perk Machine Placer](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Perk-Machine-Tool)
 
 [Barricade Creator](https://github.com/Zet0rz/nzombies/wiki/Barricade-Tool)
 
