@@ -13,7 +13,6 @@ A map script can be used to make easter eggs, modify how the game is ran, edit m
 - [Setting Up](#setting-up)
 - [Hooks, functions, and variables](#hooks-functions-variables)
 - [Tips and Tricks](#tips-and-tricks)
-- [Advanced Map Scripting](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced)
 - [Reference/Copy-paste snippets](https://github.com/Zet0rz/nzombies/wiki/Map-Script-Reference-Snippets)
 
 ***
