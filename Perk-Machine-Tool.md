@@ -361,7 +361,7 @@ This option is a dropdown containing all perks from the gamemode. Picking one ma
 ### Who's Who
 
 **Cost:** 2000  
-**Description:** Who's Who when owned, will cause the player (upon being downed) to spawn in a duplicate body at a nearby [special spawn point](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Special-Spawn-Tool) with the map starting weapon. The player has a limited time to go revive their original body or else it dies (thus losing everything that the body had on it) and is now stuck with the duplicate body.
+**Description:** Who's Who when owned, will cause the player (upon being downed) to spawn in a duplicate body at a nearby [special spawn point](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Special-Spawn-Tool) with the map starting weapon. The player has a limited time to go revive their original body or else it dies (thus losing everything that the body had on it) and is now stuck with the duplicate body.  
 **Upgrade:** N/A  
 
 ![](https://i.imgur.com/mv4K7gw.png)
