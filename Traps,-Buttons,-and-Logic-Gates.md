@@ -1,5 +1,6 @@
-> This article is about buttons and traps. How they interact with each other and how to configure them. ** SOME INFO MAY NOT BE RELEVANT ANYMORE**
 # HEAVY WIP
+> This article is about buttons and traps. How they interact with each other and how to configure them. ** SOME INFO MAY NOT BE RELEVANT ANYMORE**
+
 ## Activatable Base
 
 The Activatable base class is the interface subclassed by buttons and traps.
