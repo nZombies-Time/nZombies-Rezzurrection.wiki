@@ -1,6 +1,6 @@
 This page contains references to all nZombies related functions and features you can use in your map script. It will not cover all available functions as there are simply too many core gamemode functions that you can also use, but it will instead focus on the most map script-specific and useful functions and utilities.
 
-_For guides on how these utilities work, see [Advanced Map Scripting](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced)._
+_For guides on how these utilities work, see [Map Scripting](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Map-Scripting)._
 
 ***
 
