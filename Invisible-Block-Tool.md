@@ -1,5 +1,5 @@
 # Invisible Block Spawner
-In many Garry's Mod maps there are places you can jump to but that Zombies cannot. Blocks created with this tool will have all their physical properties in-game, but are only visible in Creative Mode. This can be used to block players from going into certain areas or to perform certain jumps. For a more dynamic, square way to block off players, see the [Invisible Wall Creator](https://github.com/Zet0rz/nzombies/wiki/Invisible-Wall-Tool) tool. The tool does not require Advanced Mode and gains no extra options from it.
+In many Garry's Mod maps there are places you can jump to but that Zombies cannot. Blocks created with this tool will have all their physical properties in-game, but are only visible in Creative Mode. This can be used to block players from going into certain areas or to perform certain jumps. For a more dynamic, square way to block off players, see the [Invisible Wall Creator](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Invisible-Wall-Tool) tool. The tool does not require Advanced Mode and gains no extra options from it.
 
 ![The tool's interface](https://i.imgur.com/63j3TR0.png)
 
