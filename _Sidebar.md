@@ -1,4 +1,4 @@
-## [Frequently Asked Questions](https://github.com/Zet0rz/nzombies/wiki/Frequently-Asked-Questions)
+## [Frequently Asked Questions](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Frequently-Asked-Questions)
 
 ### Map Creation Process
 
