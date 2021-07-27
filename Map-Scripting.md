@@ -10,9 +10,9 @@ A map script can be used to make easter eggs, modify how the game is ran, edit m
 
 # Table of Contents
 
-- [Setting Up](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting#setting-up)
-- [Hooks, functions, and variables](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting#hooks-functions-variables)
-- [Tips and Tricks](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting#tips-and-tricks)
+- [Setting Up](#setting-up)
+- [Hooks, functions, and variables](#hooks-functions-variables)
+- [Tips and Tricks](#tips-and-tricks)
 - [Advanced Map Scripting](https://github.com/Zet0rz/nzombies/wiki/Map-Scripting-Advanced)
 - [Reference/Copy-paste snippets](https://github.com/Zet0rz/nzombies/wiki/Map-Script-Reference-Snippets)
 
@@ -40,7 +40,7 @@ return mapscript
 
 _**Remember to ALWAYS return the mapscript table on which all your functions are stored!**_
 
-You will need to enable Map Script in the [Map Settings Tool](https://github.com/Zet0rz/nzombies/wiki/Map-Settings-Tool) for the map script to load next time the config is loaded.
+You will need to enable Map Script in the [Map Settings Tool](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Map-Settings) for the map script to load next time the config is loaded.
 
 ***
 
@@ -80,7 +80,7 @@ Hooks (hook.Add's), timers, global functions, and changes to global variables _w
 
 - __Map Scripts provide full Lua freedom__
 
-This means that you can script anything you want into it, even an entire gamemode. However it also means that you will get the ability to kick, ban, use HTTP, and other potentially malicious utilities. Make sure to make your code easy to read and provide an accurate description in the Map Script Description in the [Map Settings Tool](https://github.com/Zet0rz/nzombies/wiki/Map-Settings-Tool)!
+This means that you can script anything you want into it, even an entire gamemode. However it also means that you will get the ability to kick, ban, use HTTP, and other potentially malicious utilities. Make sure to make your code easy to read and provide an accurate description in the Map Script Description in the [Map Settings Tool](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Map-Settings)!
 
 - __Utilize the various nZombies map script features__
 
