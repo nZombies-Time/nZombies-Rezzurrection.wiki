@@ -73,5 +73,3 @@
 [Available Hooks](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Available-Hooks)
 
 [Map Script Reference & Snippets](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Map-Script-Reference-Snippets)
-
-### Thirdparty Addons
