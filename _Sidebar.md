@@ -74,4 +74,4 @@
 
 [Map Script Reference & Snippets](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Map-Script-Reference-Snippets)
 
-### Thirdparty Dev
+### Thirdparty Addons
