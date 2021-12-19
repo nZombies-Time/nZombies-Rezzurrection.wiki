@@ -301,7 +301,7 @@ This option is a dropdown containing all perks from the gamemode. Picking one ma
 
 **Cost:** 2000  
 **Upgrade Cost:** 4000  
-**Description:** Stamin-Up when owned will increase your sprint speed.  
+**Description:** Stamin-Up when owned will increase your sprint speed and sprint duration.  
 **Upgrade:** Doubles player sprint speed bonus.  
 
 ![](https://i.imgur.com/458LpD8.png)
