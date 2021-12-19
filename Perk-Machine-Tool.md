@@ -312,7 +312,7 @@ This option is a dropdown containing all perks from the gamemode. Picking one ma
 ### Tombstone Soda
 
 **Cost:** 2000  
-**Upgrade Cost:** 4000
+**Upgrade Cost:** 4000  
 **Description:** Tombstone Soda when owned, will cause the player to drop a tombstone when they die (not when downed.) If you pick the tombstone up after you respawn, you will get all of you weapons and perks back minus tombstone.  
 **Upgrade:** If you die while you have the upgrade of this perk, you will receive a refund for both the upgrade and the original perk.  
 
