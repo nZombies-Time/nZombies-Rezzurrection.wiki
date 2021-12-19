@@ -93,7 +93,7 @@ This option is a dropdown containing all perks from the gamemode. Picking one ma
 ### Der Wunderfizz
 
 **Cost:** 1500  
-**Description:** Der Wunderfizz works differently than other perk machines.  Instead of getting a specific perk from the machine as you normally would, when you buy Der Wunderfizz, the machine rolls a random perk based on what perks you have set to appear in the machine. You can set what perks you want to appear in this machine in your [Map Settings.]()  
+**Description:** Der Wunderfizz works differently than other perk machines.  Instead of getting a specific perk from the machine as you normally would, when you buy Der Wunderfizz, the machine rolls a random perk based on what perks you have set to appear in the machine. You can set what perks you want to appear in this machine in your [Map Settings.](https://github.com/nZombies-Time/nZombies-Rezzurrection/wiki/Map-Settings)  
 **Upgrade:** N/A  
 
 ![](https://i.imgur.com/MrvFHRy.png)
